@@ -15,11 +15,11 @@
             "id": 1045801018,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T00:43:39Z",
+            "last_commit": "2026-11-28T18:24:28Z",
             "open_issues": 1,
             "owner": "goodroot",
             "repo": "hyprwhspr",
-            "stars": 1288,
+            "stars": 1290,
             "topics": [
               "ai",
               "archlinux",
@@ -61,7 +61,7 @@
             "open_issues": 5,
             "owner": "henrysipp",
             "repo": "omarchy-nix",
-            "stars": 839,
+            "stars": 838,
             "topics": [
               "dotfiles",
               "home-manager",
@@ -87,7 +87,7 @@
             "open_issues": 38,
             "owner": "mroboff",
             "repo": "omarchy-on-cachyos",
-            "stars": 695,
+            "stars": 696,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -276,10 +276,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T04:11:07Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "deepakness",
             "repo": "omarchy-hub",
-            "stars": 40,
+            "stars": 41,
             "topics": [
               "arch-linux",
               "linux",
@@ -328,10 +328,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-27T16:40:30Z",
-            "open_issues": 7,
+            "open_issues": 10,
             "owner": "akitaonrails",
             "repo": "ai-usagebar",
-            "stars": 810,
+            "stars": 811,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -348,8 +348,8 @@
             "id": 1339459045,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:52:39Z",
-            "open_issues": 47,
+            "last_commit": "2026-11-28T17:08:55Z",
+            "open_issues": 50,
             "owner": "huacnlee",
             "repo": "omamail",
             "stars": 357,
@@ -373,62 +373,14 @@
             "description": "AirPods in the Omarchy bar: per-pod and case battery, listening mode, adaptive noise level, conversation awareness, one-bud ANC and ear detection.",
             "homepage": null,
             "id": 1336630446,
-            "language": "Rust",
+            "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:30:40Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T14:42:07Z",
+            "open_issues": 2,
             "owner": "thisisgm",
             "repo": "omarchy-pods",
-            "stars": 266,
+            "stars": 267,
             "topics": []
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Omarchy Spotify",
-          "description": "Native Quickshell Spotify client themed for Omarchy.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Spotify in Quickshell—not Chromium. About 60 MB of RAM vs ~950 MB for the desktop client, with Omarchy themes, a built-in mini player, keyboard shortcuts, and Omasing lyrics.",
-            "homepage": null,
-            "id": 1332438761,
-            "language": "QML",
-            "license": "MIT",
-            "last_commit": "2026-11-18T17:28:58Z",
-            "open_issues": 31,
-            "owner": "stappmus",
-            "repo": "Omarchy-Spotify",
-            "stars": 261,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "SHIBUMI",
-          "description": "Native bar and modular plugin suite for Omarchy Quattro.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A native bar and plugin suite for Omarchy Quattro",
-            "homepage": null,
-            "id": 1302068770,
-            "language": "QML",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-18T21:05:11Z",
-            "open_issues": 12,
-            "owner": "HANCORE-linux",
-            "repo": "Shibumi-Shell",
-            "stars": 261,
-            "topics": [
-              "omarchy",
-              "omarchy-quattro",
-              "quickshell",
-              "quickshell-plugin",
-              "quickshell-widget"
-            ]
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
         },
@@ -448,13 +400,61 @@
             "open_issues": 4,
             "owner": "SirJul1337",
             "repo": "omarchy-lock-explorer",
-            "stars": 258,
+            "stars": 264,
             "topics": [
               "hyprland",
               "lockscreen",
               "omarchy",
               "omarchy-plugin",
               "quickshell"
+            ]
+          },
+          "first_seen": "2026-08-28T23:43:11.570Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Omarchy Spotify",
+          "description": "Native Quickshell Spotify client themed for Omarchy.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Spotify in Quickshell—not Chromium. About 60 MB of RAM vs ~950 MB for the desktop client, with Omarchy themes, a built-in mini player, keyboard shortcuts, and Omasing lyrics.",
+            "homepage": null,
+            "id": 1332438761,
+            "language": "QML",
+            "license": "MIT",
+            "last_commit": "2026-11-18T17:28:58Z",
+            "open_issues": 31,
+            "owner": "stappmus",
+            "repo": "Omarchy-Spotify",
+            "stars": 262,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T23:43:11.570Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SHIBUMI",
+          "description": "Native bar and modular plugin suite for Omarchy Quattro.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A native bar and plugin suite for Omarchy Quattro",
+            "homepage": null,
+            "id": 1302068770,
+            "language": "QML",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-18T21:05:11Z",
+            "open_issues": 14,
+            "owner": "HANCORE-linux",
+            "repo": "Shibumi-Shell",
+            "stars": 261,
+            "topics": [
+              "omarchy",
+              "omarchy-quattro",
+              "quickshell",
+              "quickshell-plugin",
+              "quickshell-widget"
             ]
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -502,33 +502,12 @@
             "open_issues": 0,
             "owner": "huacnlee",
             "repo": "omarchy-mihoro",
-            "stars": 125,
+            "stars": 124,
             "topics": [
               "clash",
               "mihoro",
               "omarchy"
             ]
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "omaplug",
-          "description": "Standalone manager to enable, update, install, and remove Omarchy plugins.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Standalone Omarchy plugin manager: enable/disable, update, install, and remove plugins",
-            "homepage": null,
-            "id": 1339937939,
-            "language": "QML",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-15T07:13:03Z",
-            "open_issues": 3,
-            "owner": "fross100",
-            "repo": "omaplug",
-            "stars": 101,
-            "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
         },
@@ -689,8 +668,8 @@
             "id": 1335354904,
             "language": "QML",
             "license": "MIT",
-            "last_commit": "2026-11-24T09:03:42Z",
-            "open_issues": 27,
+            "last_commit": "2026-11-28T09:56:34Z",
+            "open_issues": 29,
             "owner": "rosakodu",
             "repo": "omarchy-dock",
             "stars": 61,
@@ -772,7 +751,7 @@
             "open_issues": 4,
             "owner": "crmne",
             "repo": "omastats",
-            "stars": 57,
+            "stars": 59,
             "topics": [
               "activity-monitor",
               "hyprland",
@@ -1012,6 +991,36 @@
         },
         {
           "node_type": "item",
+          "title": "omaFace",
+          "description": "Face unlock for the lock screen, login, sudo, and polkit prompts with an IR camera or webcam, fully local.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "omaFace: face unlock for Omarchy. IR camera for the lock screen, login, sudo and system prompts, with an eyes-open check and ask-first; webcam fallback for the lock screen.",
+            "homepage": null,
+            "id": 1425576396,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2026-11-12T03:16:32Z",
+            "open_issues": 3,
+            "owner": "L0adn9",
+            "repo": "omaface",
+            "stars": 42,
+            "topics": [
+              "arch-linux",
+              "face-recognition",
+              "face-unlock",
+              "hyprland",
+              "linux",
+              "omarchy",
+              "pam",
+              "windows-hello"
+            ]
+          },
+          "first_seen": "2026-10-22T18:53:22.793Z"
+        },
+        {
+          "node_type": "item",
           "title": "Command Bar",
           "description": "Spotlight-style command bar for launching apps, switching windows, finding files, and calculating currency and unit conversions.",
           "children": [],
@@ -1026,7 +1035,7 @@
             "open_issues": 0,
             "owner": "Saikomantisu",
             "repo": "omarchy-commandbar",
-            "stars": 40,
+            "stars": 41,
             "topics": [
               "app-launcher",
               "arch-linux",
@@ -1066,36 +1075,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "omaFace",
-          "description": "Face unlock for the lock screen, login, sudo, and polkit prompts with an IR camera or webcam, fully local.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "omaFace: face unlock for Omarchy. IR camera for the lock screen, login, sudo and system prompts, with an eyes-open check and ask-first; webcam fallback for the lock screen.",
-            "homepage": null,
-            "id": 1425576396,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2026-11-12T03:16:32Z",
-            "open_issues": 3,
-            "owner": "L0adn9",
-            "repo": "omaface",
-            "stars": 40,
-            "topics": [
-              "arch-linux",
-              "face-recognition",
-              "face-unlock",
-              "hyprland",
-              "linux",
-              "omarchy",
-              "pam",
-              "windows-hello"
-            ]
-          },
-          "first_seen": "2026-10-22T18:53:22.793Z"
         },
         {
           "node_type": "item",
@@ -1162,7 +1141,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-22T09:09:36Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "promaaa",
             "repo": "sync-calendar-omarchy",
             "stars": 34,
@@ -1721,7 +1700,7 @@
             "open_issues": 0,
             "owner": "devmobasa",
             "repo": "wayscriber",
-            "stars": 802,
+            "stars": 803,
             "topics": [
               "annotations",
               "arch-linux",
@@ -1755,7 +1734,7 @@
             "open_issues": 0,
             "owner": "devmobasa",
             "repo": "wayscriber",
-            "stars": 802,
+            "stars": 803,
             "topics": [
               "annotations",
               "arch-linux",
@@ -1789,7 +1768,7 @@
             "open_issues": 0,
             "owner": "tahayvr",
             "repo": "omarchist",
-            "stars": 795,
+            "stars": 796,
             "topics": [
               "gpui",
               "linux",
@@ -1838,7 +1817,7 @@
             "open_issues": 4,
             "owner": "HANCORE-linux",
             "repo": "waybar-themes",
-            "stars": 682,
+            "stars": 683,
             "topics": [
               "hyprland",
               "omarchy",
@@ -1868,7 +1847,7 @@
             "open_issues": 8,
             "owner": "erans",
             "repo": "hyprmon",
-            "stars": 530,
+            "stars": 529,
             "topics": [
               "hyprland",
               "monitor",
@@ -1893,7 +1872,7 @@
             "open_issues": 6,
             "owner": "crmne",
             "repo": "hyprmoncfg",
-            "stars": 485,
+            "stars": 484,
             "topics": [
               "archlinux",
               "configuration",
@@ -1945,7 +1924,7 @@
             "open_issues": 15,
             "owner": "Firstp1ck",
             "repo": "Pacsea",
-            "stars": 308,
+            "stars": 309,
             "topics": [
               "arch",
               "archlinux",
@@ -1976,16 +1955,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Omarchy installer",
+            "description": "Omarchy installer aka Gunner",
             "homepage": null,
             "id": 1027172663,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:18:01Z",
-            "open_issues": 60,
+            "last_commit": "2026-11-28T21:34:55Z",
+            "open_issues": 62,
             "owner": "omacom",
             "repo": "omarchy-iso",
-            "stars": 302,
+            "stars": 303,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -2002,11 +1981,11 @@
             "id": 1387288654,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-26T07:30:44Z",
+            "last_commit": "2026-11-28T18:02:23Z",
             "open_issues": 10,
             "owner": "crmne",
             "repo": "fastframe",
-            "stars": 269,
+            "stars": 270,
             "topics": [
               "egui",
               "rust"
@@ -2057,7 +2036,7 @@
             "open_issues": 17,
             "owner": "t4t5",
             "repo": "rencal",
-            "stars": 236,
+            "stars": 238,
             "topics": [
               "caldav",
               "calendar",
@@ -2082,11 +2061,11 @@
             "id": 1043833332,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:44:52Z",
-            "open_issues": 722,
+            "last_commit": "2026-11-28T21:52:59Z",
+            "open_issues": 736,
             "owner": "omacom",
             "repo": "omarchy-pkgs",
-            "stars": 162,
+            "stars": 164,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -2241,7 +2220,7 @@
             "id": 1174937816,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-23T13:17:16Z",
+            "last_commit": "2026-11-28T10:16:09Z",
             "open_issues": 1,
             "owner": "limehawk",
             "repo": "omarchy-vpn",
@@ -2334,7 +2313,7 @@
             "id": 1326371998,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:44:37Z",
+            "last_commit": "2026-11-28T17:36:28Z",
             "open_issues": 9,
             "owner": "x3me",
             "repo": "omacal",
@@ -2667,6 +2646,34 @@
         },
         {
           "node_type": "item",
+          "title": "omarchy-box",
+          "description": "Containerized Omarchy environment.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Omarchy VMs for testing and demos",
+            "homepage": null,
+            "id": 1037973852,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-11-24T17:41:54Z",
+            "open_issues": 0,
+            "owner": "dylanbr",
+            "repo": "omarchy-box",
+            "stars": 23,
+            "topics": [
+              "bash",
+              "omarchy",
+              "omarchy-linux",
+              "qemu",
+              "virtual-machine",
+              "virtualization"
+            ]
+          },
+          "first_seen": "2026-08-28T23:43:11.570Z"
+        },
+        {
+          "node_type": "item",
           "title": "clipboard-manager",
           "description": "Windows-like clipboard manager for Omarchy.",
           "children": [],
@@ -2683,34 +2690,6 @@
             "repo": "clipboard-manager",
             "stars": 22,
             "topics": []
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "omarchy-box",
-          "description": "Containerized Omarchy environment.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Omarchy VMs for testing and demos",
-            "homepage": null,
-            "id": 1037973852,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-11-24T17:41:54Z",
-            "open_issues": 0,
-            "owner": "dylanbr",
-            "repo": "omarchy-box",
-            "stars": 22,
-            "topics": [
-              "bash",
-              "omarchy",
-              "omarchy-linux",
-              "qemu",
-              "virtual-machine",
-              "virtualization"
-            ]
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
         },
@@ -2908,27 +2887,6 @@
         },
         {
           "node_type": "item",
-          "title": "omarchy-themes-generator",
-          "description": "Tool for generating custom Omarchy themes.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Context package for generating Omarchy Theme folders.",
-            "homepage": null,
-            "id": 1035649409,
-            "language": null,
-            "license": null,
-            "last_commit": "2025-08-26T15:50:45Z",
-            "open_issues": 0,
-            "owner": "hipsterusername",
-            "repo": "omarchy-themes-generator",
-            "stars": 11,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
           "title": "omarchy-workspace-mover",
           "description": "An Omarchy plugin for moving workspaces between monitors.",
           "children": [],
@@ -2985,6 +2943,27 @@
             "open_issues": 0,
             "owner": "thatmechguy",
             "repo": "omarchy-material-waybar",
+            "stars": 10,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T23:43:11.570Z"
+        },
+        {
+          "node_type": "item",
+          "title": "omarchy-themes-generator",
+          "description": "Tool for generating custom Omarchy themes.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Context package for generating Omarchy Theme folders.",
+            "homepage": null,
+            "id": 1035649409,
+            "language": null,
+            "license": null,
+            "last_commit": "2025-08-26T15:50:45Z",
+            "open_issues": 0,
+            "owner": "hipsterusername",
+            "repo": "omarchy-themes-generator",
             "stars": 10,
             "topics": []
           },
@@ -3168,10 +3147,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-27T11:10:31Z",
-            "open_issues": 282,
+            "open_issues": 285,
             "owner": "crmne",
             "repo": "spotifast",
-            "stars": 10871,
+            "stars": 10892,
             "topics": [
               "audio",
               "cross-platform",
@@ -3205,11 +3184,11 @@
             "id": 1350713137,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T09:10:33Z",
-            "open_issues": 394,
+            "last_commit": "2026-11-28T14:03:30Z",
+            "open_issues": 403,
             "owner": "crmne",
             "repo": "zapfast",
-            "stars": 5201,
+            "stars": 5265,
             "topics": [
               "chat",
               "desktop-app",
@@ -3258,11 +3237,11 @@
             "id": 994103017,
             "language": "HTML",
             "license": null,
-            "last_commit": "2026-11-27T21:18:30Z",
-            "open_issues": 172,
+            "last_commit": "2026-11-28T20:04:30Z",
+            "open_issues": 176,
             "owner": "omacom",
             "repo": "omarchy-site",
-            "stars": 156,
+            "stars": 157,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -3401,7 +3380,7 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-25T02:28:40Z",
-            "open_issues": 5,
+            "open_issues": 4,
             "owner": "omacom",
             "repo": "omarchy-mirror",
             "stars": 14,
@@ -3458,8 +3437,8 @@
             "id": 1314624489,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:28:30Z",
-            "open_issues": 1083,
+            "last_commit": "2026-11-28T21:45:45Z",
+            "open_issues": 1107,
             "owner": "omacom",
             "repo": "omarchy-plugin-marketplace",
             "stars": 407,
@@ -3511,11 +3490,11 @@
             "id": 994093166,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:47:04Z",
-            "open_issues": 7144,
+            "last_commit": "2026-11-28T21:36:20Z",
+            "open_issues": 7238,
             "owner": "omacom",
             "repo": "omarchy",
-            "stars": 47698,
+            "stars": 47739,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -3532,11 +3511,11 @@
             "id": 994093166,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:47:04Z",
-            "open_issues": 7144,
+            "last_commit": "2026-11-28T21:36:20Z",
+            "open_issues": 7238,
             "owner": "omacom",
             "repo": "omarchy",
-            "stars": 47698,
+            "stars": 47739,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -3553,11 +3532,11 @@
             "id": 994093166,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:47:04Z",
-            "open_issues": 7144,
+            "last_commit": "2026-11-28T21:36:20Z",
+            "open_issues": 7238,
             "owner": "omacom",
             "repo": "omarchy",
-            "stars": 47698,
+            "stars": 47739,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -3584,7 +3563,7 @@
             "open_issues": 10,
             "owner": "imbypass",
             "repo": "omarchy-theme-hook",
-            "stars": 215,
+            "stars": 214,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -3605,7 +3584,7 @@
             "open_issues": 1,
             "owner": "JJDizz1L",
             "repo": "aetheria",
-            "stars": 132,
+            "stars": 133,
             "topics": [
               "omarchy-theme"
             ]
@@ -3649,7 +3628,7 @@
             "open_issues": 0,
             "owner": "Grenish",
             "repo": "omarchy-akane-theme",
-            "stars": 110,
+            "stars": 111,
             "topics": [
               "omarchy",
               "omarchy-theme"
@@ -3764,6 +3743,32 @@
         },
         {
           "node_type": "item",
+          "title": "omarchy-blackturq-theme",
+          "description": "Black turquoise theme based on Evo80 keyboard color pattern.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "BlackTurq — A bold black & turquoise Linux theme for omarchy.org",
+            "homepage": "https://github.com/basecamp/omarchy",
+            "id": 1059027884,
+            "language": "CSS",
+            "license": "MIT",
+            "last_commit": "2026-11-06T08:52:26Z",
+            "open_issues": 0,
+            "owner": "HANCORE-linux",
+            "repo": "omarchy-blackturq-theme",
+            "stars": 67,
+            "topics": [
+              "archlinux",
+              "omarchy",
+              "omarchy-theme",
+              "ricing"
+            ]
+          },
+          "first_seen": "2026-08-28T23:43:11.570Z"
+        },
+        {
+          "node_type": "item",
           "title": "omarchy-blackgold-theme",
           "description": "Sleek black-and-gold theme with luxurious aesthetics.",
           "children": [],
@@ -3779,32 +3784,6 @@
             "owner": "HANCORE-linux",
             "repo": "omarchy-blackgold-theme",
             "stars": 66,
-            "topics": [
-              "archlinux",
-              "omarchy",
-              "omarchy-theme",
-              "ricing"
-            ]
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "omarchy-blackturq-theme",
-          "description": "Black turquoise theme based on Evo80 keyboard color pattern.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "BlackTurq — A bold black & turquoise Linux theme for omarchy.org",
-            "homepage": "https://github.com/basecamp/omarchy",
-            "id": 1059027884,
-            "language": "CSS",
-            "license": "MIT",
-            "last_commit": "2026-11-06T08:52:26Z",
-            "open_issues": 0,
-            "owner": "HANCORE-linux",
-            "repo": "omarchy-blackturq-theme",
-            "stars": 65,
             "topics": [
               "archlinux",
               "omarchy",
@@ -4819,6 +4798,40 @@
         },
         {
           "node_type": "item",
+          "title": "omarchy-outpost-theme",
+          "description": "Dark theme with petroleum, bronze, and ivory colors and robot-inspired pixel art wallpapers.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A pixel art theme for Omarchy inspired by remote outposts, wild landscapes, and life alongside robots.",
+            "homepage": null,
+            "id": 1364990431,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-10-12T19:42:57Z",
+            "open_issues": 0,
+            "owner": "simoz",
+            "repo": "omarchy-outpost-theme",
+            "stars": 19,
+            "topics": [
+              "dark-theme",
+              "linux",
+              "omarchy",
+              "omarchy-theme",
+              "omarchy-themes",
+              "pixel-art",
+              "retrofu",
+              "retrofuturism",
+              "retrofuturistic",
+              "robots",
+              "wallpaper",
+              "wallpaper-theme"
+            ]
+          },
+          "first_seen": "2026-09-19T17:29:05.499Z"
+        },
+        {
+          "node_type": "item",
           "title": "omarchy-snow-theme",
           "description": "Snow theme with clean winter-inspired aesthetics.",
           "children": [],
@@ -4907,40 +4920,6 @@
         },
         {
           "node_type": "item",
-          "title": "omarchy-outpost-theme",
-          "description": "Dark theme with petroleum, bronze, and ivory colors and robot-inspired pixel art wallpapers.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A pixel art theme for Omarchy inspired by remote outposts, wild landscapes, and life alongside robots.",
-            "homepage": null,
-            "id": 1364990431,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-10-12T19:42:57Z",
-            "open_issues": 0,
-            "owner": "simoz",
-            "repo": "omarchy-outpost-theme",
-            "stars": 18,
-            "topics": [
-              "dark-theme",
-              "linux",
-              "omarchy",
-              "omarchy-theme",
-              "omarchy-themes",
-              "pixel-art",
-              "retrofu",
-              "retrofuturism",
-              "retrofuturistic",
-              "robots",
-              "wallpaper",
-              "wallpaper-theme"
-            ]
-          },
-          "first_seen": "2026-09-19T17:29:05.499Z"
-        },
-        {
-          "node_type": "item",
           "title": "omarchy-fire-and-shadow-theme",
           "description": "A moody, somber theme based on the paintings of Joseph Wright.",
           "children": [],
@@ -4964,6 +4943,48 @@
               "omarchy-theme",
               "rice",
               "wallpaper-pack"
+            ]
+          },
+          "first_seen": "2026-08-28T23:43:11.570Z"
+        },
+        {
+          "node_type": "item",
+          "title": "omarchy-frutiger-aero",
+          "description": "Frutiger Aero theme with 6 EWW desktop widgets, liquid glass aesthetics, celestial gradients, and light/dark support.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Frutiger Aero theme set for Omarchy on Hyprland — glassmorphism, transparent windows, blur, authentic wallpapers",
+            "homepage": null,
+            "id": 1256841483,
+            "language": "SCSS",
+            "license": "MIT",
+            "last_commit": "2026-10-26T01:26:50Z",
+            "open_issues": 2,
+            "owner": "VECTORG99",
+            "repo": "omarchy-frutiger-aero",
+            "stars": 17,
+            "topics": [
+              "aero-theme",
+              "alacritty",
+              "awesome-omarchy",
+              "cachyos",
+              "desktop-environment",
+              "dotfiles",
+              "eww-widgets",
+              "frutiger-aero",
+              "glassmorphism",
+              "hyprland",
+              "hyprlock",
+              "linux",
+              "omarchy-theme",
+              "rice",
+              "scss",
+              "theme",
+              "translucent",
+              "vista-style",
+              "waybar",
+              "wayland"
             ]
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -5038,48 +5059,6 @@
             "topics": [
               "omarchy",
               "omarchy-theme"
-            ]
-          },
-          "first_seen": "2026-08-28T23:43:11.570Z"
-        },
-        {
-          "node_type": "item",
-          "title": "omarchy-frutiger-aero",
-          "description": "Frutiger Aero theme with 6 EWW desktop widgets, liquid glass aesthetics, celestial gradients, and light/dark support.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Frutiger Aero theme set for Omarchy on Hyprland — glassmorphism, transparent windows, blur, authentic wallpapers",
-            "homepage": null,
-            "id": 1256841483,
-            "language": "SCSS",
-            "license": "MIT",
-            "last_commit": "2026-10-26T01:26:50Z",
-            "open_issues": 2,
-            "owner": "VECTORG99",
-            "repo": "omarchy-frutiger-aero",
-            "stars": 16,
-            "topics": [
-              "aero-theme",
-              "alacritty",
-              "awesome-omarchy",
-              "cachyos",
-              "desktop-environment",
-              "dotfiles",
-              "eww-widgets",
-              "frutiger-aero",
-              "glassmorphism",
-              "hyprland",
-              "hyprlock",
-              "linux",
-              "omarchy-theme",
-              "rice",
-              "scss",
-              "theme",
-              "translucent",
-              "vista-style",
-              "waybar",
-              "wayland"
             ]
           },
           "first_seen": "2026-08-28T23:43:11.570Z"
@@ -5899,7 +5878,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:59:53.816Z",
+    "last_updated": "2026-11-28T21:54:41.999Z",
     "original_repository_info": {
       "archived": false,
       "description": "⚡A curated list of awesome omarchy resources",
@@ -5908,7 +5887,7 @@
       "language": "HTML",
       "license": "CC0-1.0",
       "last_commit": "2026-11-16T19:58:47Z",
-      "open_issues": 11,
+      "open_issues": 13,
       "owner": "aorumbayev",
       "repo": "awesome-omarchy",
       "stars": 740,
